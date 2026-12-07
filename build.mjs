@@ -5,7 +5,7 @@ import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { createCipheriv, createHash, randomBytes } from 'node:crypto';
 
 const SRC = 'src/app.html', OUT = 'index.html', KEYFILE = '.clau';
-const URL_BASE = 'https://marcsaezserra1-cmd.github.io/prova-espartana/';
+const URL_BASE = 'https://prova-espartana.github.io/';
 
 // Clau: es crea un sol cop i es guarda a .clau (mai es puja a GitHub).
 if (!existsSync(KEYFILE)) writeFileSync(KEYFILE, randomBytes(12).toString('base64url') + '\n');
